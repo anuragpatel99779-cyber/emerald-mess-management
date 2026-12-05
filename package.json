@@ -1,0 +1,13 @@
+{
+  "name": "mess-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack Hostel & College Mess Management System",
+  "private": true,
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "start:server": "npm --prefix server start",
+    "test:server": "npm --prefix server test",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build"
+  }
+}
